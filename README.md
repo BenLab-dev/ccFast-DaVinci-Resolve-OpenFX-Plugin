@@ -37,6 +37,8 @@ All contact runs through GitHub. In ccFast, open *Help › Feedback*: your brows
 - [Works for me](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=works.yml)
 - [Report a problem](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=problem.yml)
 
+No time for a form? Just leave a short comment in [Works for you?](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/2) – for example *Windows 11 · RTX 4070 · Resolve Studio 21.1.2 · works*.
+
 Please do not post personal data.
 
 ## Updates
