@@ -1,0 +1,54 @@
+title: "AMD/Intel: "
+labels: ["amd-intel-beta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing ccFast on AMD or Intel graphics.
+        1. Download **ccFast_opencl_check.exe** from the latest release and double-click it. After about a minute it writes **ccFast_opencl_check.txt** next to itself.
+        2. Paste the text of that file below.
+        3. Tell us how ccFast runs in DaVinci Resolve.
+        Please write only about your computer and software – no personal data.
+  - type: input
+    id: version
+    attributes:
+      label: ccFast version
+      placeholder: "2.512"
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card and driver version
+      placeholder: "e.g. AMD Radeon RX 7800 XT, Adrenalin 25.10.1"
+    validations:
+      required: true
+  - type: input
+    id: resolve
+    attributes:
+      label: DaVinci Resolve version
+      placeholder: "e.g. DaVinci Resolve Studio 21.1.2"
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: Result of the graphics check
+      description: The text from ccFast_opencl_check.txt.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: resolve-result
+    attributes:
+      label: ccFast in DaVinci Resolve
+      options:
+        - Works, the picture appears quickly
+        - Works, but the first picture takes long (more than a minute)
+        - Does not work (please describe below)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?

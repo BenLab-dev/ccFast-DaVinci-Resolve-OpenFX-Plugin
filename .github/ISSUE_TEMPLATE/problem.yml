@@ -1,0 +1,50 @@
+name: Report a problem
+description: Something does not work as it should.
+title: "Problem: "
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe what happened so we can try it ourselves.
+        Write only about your computer and software – no names, e-mail addresses or other personal data, also not in screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: ccFast version
+      placeholder: "2.512"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: "macOS or Windows"
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card
+      placeholder: "e.g. NVIDIA GeForce RTX 4070, AMD Radeon RX 7800 XT, Apple M2"
+    validations:
+      required: true
+  - type: input
+    id: resolve
+    attributes:
+      label: DaVinci Resolve version
+      placeholder: "e.g. DaVinci Resolve Studio 21.1.2 or DaVinci Resolve 21.1.2 (free)"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshots
+      description: Drag pictures into this field. Please hide anything private.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AMD and Intel graphics (beta)
+    url: https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/categories/amd-intel-beta
+    about: Run the graphics check and tell us how ccFast runs on your AMD or Intel card.
+  - name: Questions and ideas
+    url: https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions
+    about: Ask and discuss in the Discussions.
