@@ -8,6 +8,7 @@
 - Everything else: drag right in the picture
 - Any footage: RAW, ProRes or H.265
 - Optional: Normalize finishes the clip
+- Ready for AI: an assistant balances a whole timeline for you
 
 <img src="docs/viewer.png" alt="The ccFast bar in the DaVinci Resolve viewer">
 
@@ -63,6 +64,19 @@ Exposure, contrast, tones, white balance, skin, saturation and your LUT: the who
 
 Select the clips of a scene and click Auto Balance in one of them. Every other clip is matched to it: same exposure, same skin. Normalize and Reset work on the whole selection too.
 
+## Remote control by AI
+
+ccFast is prepared to be run by an AI assistant. Instead of clicking through 300 clips, you say:
+
+> **"Balance my timeline with ccFast."**
+
+The assistant runs ccFast's own script on every clip of the timeline – Auto Balance, and Normalize if you want it – and a window tells you when it is done. Clips that already have ccFast keep their grade, other nodes and keyframes; only exposure and white balance are set. Nothing is rendered and nothing leaves your computer. Afterwards the assistant tells you which clips you should look at – the final touch is yours.
+
+- **You need** DaVinci Resolve **Studio** with *Preferences › System › General › External scripting using: Local*, and an assistant that may run programs on your computer. Tested with **Claude Code** on the Mac; on Windows not yet tested.
+- **Set up once:** in ccFast open *Help › Remote control by AI* and give the assistant the short text there (Copy button). It keeps the rules: use only ccFast, do no grading of its own, ask before changing the look.
+- **The guide for the assistant** is inside the plug-in: `Contents/Resources/auto_balance/AI-INTERFACE.md`.
+- **Free version of Resolve:** use *Workspace › Scripts › ccFast* on the Color page instead – Auto Balance, Normalize and Reset for the selected clips.
+
 ## Requirements
 
 | | |
@@ -70,6 +84,7 @@ Select the clips of a scene and click Auto Balance in one of them. Every other c
 | DaVinci Resolve | 21 or later, free version or Studio |
 | Mac | Apple silicon (M1 or later), macOS 11 or later · also runs in Fusion Studio |
 | Windows | Windows 10 or 11, 64-bit · NVIDIA graphics · **AMD and Intel graphics: beta** |
+| Remote control by AI | DaVinci Resolve Studio · tested with Claude Code on the Mac |
 | Find it | type **cc** in the effects search |
 
 **AMD and Intel graphics are in beta.** ccFast runs on them, but it has been checked on few computers. Please tell us how it runs on yours in [AMD Intel Beta](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/categories/amd-intel-beta).
