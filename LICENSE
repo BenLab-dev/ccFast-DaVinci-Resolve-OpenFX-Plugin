@@ -1,0 +1,51 @@
+ccFast – Licence Agreement
+Version 1.0 · 29 October 2026
+
+1. Scope
+This agreement applies to the ccFast OpenFX plug-in, its installers, its help and the graphics check program
+(together "the Software"). The Software is provided free of charge by its author ("we"). Who we are and how to
+reach us is in the imprint on our GitHub page:
+https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin
+
+2. What you may do
+You may install and use the Software free of charge, for private and for commercial work, on any number of your own
+computers. Everything you create with it – pictures, films, grades – belongs to you.
+
+3. What you may not do
+a) Sell, rent, lend or pass on the Software, or offer it for download anywhere else. Please link to our GitHub page
+   instead.
+b) Change, translate, decompile, disassemble or otherwise take apart the Software, except where the law expressly
+   allows this and it cannot be ruled out by agreement (for example to make it work with other programs).
+c) Use the Software, parts of it or knowledge gained from it to build, train or improve another product or service
+   that does the same job.
+d) Remove or change the name ccFast, copyright notices or licence texts.
+
+4. Ownership
+The Software is licensed to you, not sold. All rights in the Software, its code, its image processing and the name
+ccFast stay with us. The Software contains components by other authors; they come with their own licences, listed in
+THIRD-PARTY-NOTICES.txt and the other licence files in the plug-in (Contents/Resources). For those components their
+licences apply.
+
+5. Later versions
+We may change these terms for later versions, and later versions or additional features may cost money. A version
+you have downloaded stays usable under the terms that came with it.
+
+6. Your data
+The Software does not connect to the internet and sends no data. Feedback on GitHub is voluntary and subject to
+GitHub's terms.
+
+7. No warranty
+The Software is a free gift and is provided as it is. We do not promise that it is free of errors or suits a
+particular purpose. Please check your results before you deliver them and keep backups of your projects.
+
+8. Liability
+Because the Software is given free of charge, we are liable only for intent and gross negligence. This does not limit
+liability for injury to life, body or health, or under the German Product Liability Act.
+
+9. End of the licence
+If you break these terms, your licence ends automatically and you must delete the Software.
+
+10. Law
+The law of the Federal Republic of Germany applies, without the UN Convention on Contracts for the International Sale
+of Goods. If you are a consumer, the mandatory consumer protection of the country you live in stays in force. If one
+part of these terms is invalid, the rest remains valid.

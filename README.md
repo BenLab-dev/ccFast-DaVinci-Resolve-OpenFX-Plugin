@@ -1,13 +1,18 @@
+<p align="center"><img src="docs/logo.png" width="128" alt="ccFast"></p>
+
 # ccFast – Face-driven color balance · OpenFX plugin for DaVinci Resolve
 
-Free OpenFX (OFX) plugin for DaVinci Resolve. One click sets exposure and white balance from the face. ACES 2.0. Mac and Windows.
+**The correction you do in Resolve anyway. Just faster.** Free OpenFX plug-in for DaVinci Resolve on Mac and Windows.
 
-## What it does
+- Exposure and white balance from the face – one click
+- Everything else: drag right in the picture
+- Any footage: RAW, ProRes or H.265
+- Optional: Normalize finishes the clip
 
-- **Auto Balance (A):** exposure and white balance from the faces in the shot.
-- **Normalize:** sets black and white so the picture uses the full range.
-- **Drag in the viewer:** exposure, tones, white balance and saturation directly in the picture.
-- **Select Face, Select Skin, Select Neutrals:** draw an ellipse, ccFast measures inside it.
+<img src="docs/viewer.png" alt="The ccFast bar in the DaVinci Resolve viewer">
+
+> [!IMPORTANT]
+> **Switch on the Open FX overlay.** In Resolve's viewer, set the overlay menu (bottom left, the **fx** button) to **Open FX Overlay**. Only then does the ccFast bar appear in the picture, and you can work with the mouse right in the image.
 
 ## Download and install
 
@@ -17,18 +22,57 @@ Get the latest version under [Releases](https://github.com/BenLab-dev/ccFast-DaV
 
 **Windows (64-bit):** quit DaVinci Resolve and double-click `ccFast_<version>_Windows_Setup.exe`. If Windows shows *Windows protected your PC*, click *More info*, then *Run anyway*. To remove ccFast: *Settings › Apps › Installed apps › ccFast › Uninstall*.
 
-Start DaVinci Resolve: ccFast is in the Effects library under OpenFX. In the viewer, set the overlay to *Open FX Overlay* to see the toolbar. The Help button in the plugin explains every tool.
+Start DaVinci Resolve and type **cc** in the effects search. Drop ccFast on a clip or a node, then switch on the **Open FX Overlay** as shown above. The Help button in the plug-in explains every tool.
+
+## Work in the picture
+
+<img src="docs/bar.png" alt="The ccFast bar">
+
+Colorists use panels to keep their eyes on the image. ccFast does it with a mouse: pick a tool, drag in the picture.
+
+- **One hand** – the whole plug-in runs with one hand on the mouse. No shortcuts to remember.
+- **Click to switch** – a click in the picture without dragging steps to the next area.
+- **One direction per drag** – up and down, left and right: the first direction counts until you let go.
+- **Built for speed** – thought through from A to Z. No detours, no interruptions.
+
+## All tools
+
+<img src="docs/tools.png" alt="All ccFast tools: Exposure, White Balance, Saturation, Automatic">
+
+## Built around the face
+
+ccFast stands for color correction that starts from the face.
+
+- **A face is in almost every shot** – and it is what the audience looks at first.
+- **White and grey are not.** Plenty of frames have nothing neutral to pick.
+- **And grey is not always grey.** A grey wall in the shade or a white shirt under a warm lamp will fool a neutral picker.
+
+ccFast finds the faces – even small ones in a wide shot – and weighs them by size and position. No face, no change: intended light keeps its colour. Everything runs on your own computer; no cloud, no upload.
+
+## Balance first
+
+LUTs and looks are everywhere. The balance underneath gets little attention – yet balancing is the slow part: exposure, white balance and skin, shot by shot. With 300 or 400 clips it grinds, and copy and paste grade won't match a scene. ccFast does the groundwork, so you keep the time for the creative grade.
+
+## One node, wherever you work
+
+<img src="docs/workflow.png" alt="Edit page, Color page, Fusion – and one ccFast node instead of seven">
+
+Exposure, contrast, tones, white balance, skin, saturation and your LUT: the whole base grade in one node. **Bring your own look:** load your film LUT inside ccFast and balance cleanly underneath it.
+
+## Whole scenes at once
+
+Select the clips of a scene and click Auto Balance in one of them. Every other clip is matched to it: same exposure, same skin. Normalize and Reset work on the whole selection too.
 
 ## Requirements
 
 | | |
 |---|---|
-| DaVinci Resolve | free version or Studio, 20 or newer |
-| macOS | Apple silicon |
-| Windows | Windows 10 or 11, 64-bit |
-| Graphics on Windows | NVIDIA · **AMD and Intel: beta** |
+| DaVinci Resolve | 21 or later, free version or Studio |
+| Mac | Apple silicon (M1 or later), macOS 11 or later · also runs in Fusion Studio |
+| Windows | Windows 10 or 11, 64-bit · NVIDIA graphics · **AMD and Intel graphics: beta** |
+| Find it | type **cc** in the effects search |
 
-**AMD and Intel graphics are in beta.** ccFast runs on them, but it has been checked on few computers. Please tell us how it runs on yours in [AMD and Intel beta](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/categories/amd-intel-beta).
+**AMD and Intel graphics are in beta.** ccFast runs on them, but it has been checked on few computers. Please tell us how it runs on yours in [AMD Intel Beta](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/categories/amd-intel-beta).
 
 ## Feedback
 
@@ -37,14 +81,12 @@ All contact runs through GitHub. In ccFast, open *Help › Feedback*: your brows
 - [Works for me](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=works.yml)
 - [Report a problem](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=problem.yml)
 
-No time for a form? Just leave a short comment in [Works for you?](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/2) – for example *Windows 11 · RTX 4070 · Resolve Studio 21.1.2 · works*.
-
-Please do not post personal data.
+No time for a form? Just leave a short comment in [Works for you?](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/2) – for example *Windows 11 · RTX 4070 · Resolve Studio 21.1.2 · ccFast 1.0.1 · works*. Please do not post personal data.
 
 ## Updates
 
-Click *Watch › Custom › Releases* at the top of this page to hear about new versions.
+Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast 1.0.1*.
 
-## Licences
+## Licence
 
-ccFast uses third-party components; their licences are in the plugin, `Contents/Resources` (THIRD-PARTY-NOTICES.txt and the other licence files).
+ccFast is free for private and commercial work. Please do not pass it on, change it or take it apart – the full terms are in [LICENSE](LICENSE). ccFast uses components by other authors; their licences are in the plug-in, `Contents/Resources` (THIRD-PARTY-NOTICES.txt and the other licence files).
