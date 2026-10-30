@@ -13,7 +13,7 @@ body:
     id: version
     attributes:
       label: ccFast version
-      placeholder: "1.0.0"
+      placeholder: "Free Edition 1.0.2"
     validations:
       required: true
   - type: input

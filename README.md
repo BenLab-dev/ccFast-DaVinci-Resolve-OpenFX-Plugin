@@ -2,7 +2,7 @@
 
 # ccFast – Face-driven color balance · OpenFX plugin for DaVinci Resolve
 
-**The correction you do in Resolve anyway. Just faster.** Free OpenFX plug-in for DaVinci Resolve on Mac and Windows.
+**The correction you do in Resolve anyway. Just faster.** **ccFast Free Edition** – a free OpenFX plug-in for DaVinci Resolve on Mac and Windows.
 
 - Exposure and white balance from the face – one click
 - Everything else: drag right in the picture
@@ -19,9 +19,9 @@
 
 Get the latest version under [Releases](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases).
 
-**macOS (Apple silicon):** quit DaVinci Resolve and double-click `ccFast_<version>_macOS.pkg`. macOS says it cannot check the package – click *Done*, open *System Settings › Privacy & Security* and click *Open Anyway*. Then follow the installer.
+**macOS (Apple silicon):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_macOS.pkg`. macOS says it cannot check the package – click *Done*, open *System Settings › Privacy & Security* and click *Open Anyway*. Then follow the installer.
 
-**Windows (64-bit):** quit DaVinci Resolve and double-click `ccFast_<version>_Windows_Setup.exe`. If Windows shows *Windows protected your PC*, click *More info*, then *Run anyway*. To remove ccFast: *Settings › Apps › Installed apps › ccFast › Uninstall*.
+**Windows (64-bit):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_Windows_Setup.exe`. If Windows shows *Windows protected your PC*, click *More info*, then *Run anyway*. To remove ccFast: *Settings › Apps › Installed apps › ccFast Free Edition › Uninstall*.
 
 Start DaVinci Resolve and type **cc** in the effects search. Drop ccFast on a clip or a node, then switch on the **Open FX Overlay** as shown above. The Help button in the plug-in explains every tool.
 
@@ -96,12 +96,12 @@ All contact runs through GitHub. In ccFast, open *Help › Feedback*: your brows
 - [Works for me](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=works.yml)
 - [Report a problem](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=problem.yml)
 
-No time for a form? Just leave a short comment in [Works for you?](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/2) – for example *Windows 11 · RTX 4070 · Resolve Studio 21.1.2 · ccFast 1.0.1 · works*. Please do not post personal data.
+No time for a form? Just leave a short comment in [Works for you?](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/2) – for example *Windows 11 · RTX 4070 · Resolve Studio 21.1.2 · ccFast Free Edition 1.0.2 · works*. Please do not post personal data.
 
 ## Updates
 
-Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast 1.0.1*.
+Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast Free Edition 1.0.2*.
 
 ## Licence
 
-ccFast is free for private and commercial work. Please do not pass it on, change it or take it apart – the full terms are in [LICENSE](LICENSE). ccFast uses components by other authors; their licences are in the plug-in, `Contents/Resources` (THIRD-PARTY-NOTICES.txt and the other licence files).
+ccFast Free Edition is free for private and commercial work. Please do not pass it on, change it or take it apart – the full terms are in [LICENSE](LICENSE). ccFast uses components by other authors; their licences are in the plug-in, `Contents/Resources` (THIRD-PARTY-NOTICES.txt and the other licence files).
