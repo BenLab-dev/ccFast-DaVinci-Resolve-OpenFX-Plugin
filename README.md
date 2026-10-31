@@ -2,7 +2,7 @@
 
 # ccFast – Face-driven color balance · OpenFX plugin for DaVinci Resolve
 
-**The correction you do in Resolve anyway. Just faster.** **ccFast Free Edition** – a free OpenFX plug-in for DaVinci Resolve on Mac and Windows.
+**The correction you do in Resolve anyway. Just faster.** **ccFast Free Edition** – a free OpenFX plug-in for DaVinci Resolve on Mac and Windows. The go-to balancer for your daily work.
 
 - Exposure and white balance from the face – one click
 - Everything else: drag right in the picture
@@ -25,6 +25,13 @@ Get the latest version under [Releases](https://github.com/BenLab-dev/ccFast-DaV
 
 Start DaVinci Resolve and type **cc** in the effects search. Drop ccFast on a clip or a node, then switch on the **Open FX Overlay** as shown above. The Help button in the plug-in explains every tool.
 
+## Feels like part of Resolve – because it lives there
+
+- The bar sits right in Resolve's viewer, under Resolve's own controls.
+- Same dark grey, same type, same line icons. The active tool lights up white.
+- No extra window, no second app, nothing to switch to.
+- Copy, paste, keyframe and save as a PowerGrade like any Resolve node.
+
 ## Work in the picture
 
 <img src="docs/bar.png" alt="The ccFast bar">
@@ -40,6 +47,14 @@ Colorists use panels to keep their eyes on the image. ccFast does it with a mous
 
 <img src="docs/tools.png" alt="All ccFast tools: Exposure, White Balance, Saturation, Automatic">
 
+| Exposure | White Balance | Saturation | Automatic |
+|---|---|---|---|
+| **Select Face** – exposure from the face | **Select Neutrals** – grey turns neutral | **Protect Skin** – skin stays natural | **Auto Balance** – exposure and white balance from the face |
+| **Contrast** – drag left or right | **Select Skin** – white balance from the skin | **Skin Tone** – change only the skin | **Normalize** – optional finish: black and white in place, also after your LUT |
+| **Tones** – shadows, mid tones, highlights | **Kelvin and Tint** – drag up and down, left and right | **Saturation** – drag up or down | **Reset All** – all controls back to the start |
+
+Auto Balance, Normalize and Reset All also work on several selected clips at once.
+
 ## Built around the face
 
 ccFast stands for color correction that starts from the face.
@@ -48,17 +63,36 @@ ccFast stands for color correction that starts from the face.
 - **White and grey are not.** Plenty of frames have nothing neutral to pick.
 - **And grey is not always grey.** A grey wall in the shade or a white shirt under a warm lamp will fool a neutral picker.
 
-ccFast finds the faces – even small ones in a wide shot – and weighs them by size and position. No face, no change: intended light keeps its colour. Everything runs on your own computer; no cloud, no upload.
+### Under the hood: shot, not graded
+
+**Intelligence, not chance**
+- Finds the faces – even small ones in a wide shot – and weighs them by size and position.
+- Measures the skin against a standard from measured skin spectra.
+- No face, no change. Intended light keeps its colour.
+- Runs entirely on your own computer. No cloud, no upload.
+
+**No tricks: precise maths in linear light, tuned to human vision**
+- **Exposure** – real stops: a multiplication in linear scene light, like opening the aperture.
+- **White balance** – chromatic adaptation, the way the eye adjusts to a new light. More than a temperature and tint shift.
+- **Contrast and tones** – in linear light, pivoting on 18 % mid grey and measured in stops.
+- **Saturation and skin** – in a perceptual colour model: colourfulness changes, hue and lightness stay.
+- Displayed with ACES 2.0, itself built on a model of human colour perception.
 
 ## Balance first
 
-LUTs and looks are everywhere. The balance underneath gets little attention – yet balancing is the slow part: exposure, white balance and skin, shot by shot. With 300 or 400 clips it grinds, and copy and paste grade won't match a scene. ccFast does the groundwork, so you keep the time for the creative grade.
+LUTs and looks are everywhere. The balance underneath gets little attention – yet balancing is the slow part: exposure, white balance and skin, shot by shot. With 300 or 400 clips it grinds, and copy and paste grade won't match a scene. ccFast does the groundwork, so you keep the time for the creative grade. Sometimes a clean shot with natural skin is the most beautiful version.
 
 ## One node, wherever you work
 
 <img src="docs/workflow.png" alt="Edit page, Color page, Fusion – and one ccFast node instead of seven">
 
-Exposure, contrast, tones, white balance, skin, saturation and your LUT: the whole base grade in one node. **Bring your own look:** load your film LUT inside ccFast and balance cleanly underneath it.
+Exposure, contrast, tones, white balance, skin, saturation and your LUT: the whole base grade in one node. The project stays clean.
+
+- **Edit page – on the timeline:** add it to a clip as an effect. No need to open the Color page.
+- **Color page – as a node:** anywhere in your node tree, also behind other nodes.
+- **Fusion – in the comp:** the same tools and the same bar in the Fusion node tree.
+
+**Bring your own look:** load your film LUT inside ccFast and balance cleanly underneath it.
 
 ## Whole scenes at once
 
@@ -105,6 +139,7 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 | Windows | Windows 10 or 11, 64-bit · NVIDIA graphics · **AMD and Intel graphics: beta** |
 | Photo albums | DaVinci Resolve 21.1.2 or later |
 | Remote control by AI | DaVinci Resolve Studio · tested with Claude Code on the Mac |
+| Engine | on the graphics card for maximum speed: Metal on the Mac, CUDA (NVIDIA) and OpenCL (AMD, Intel) on Windows |
 | Find it | type **cc** in the effects search |
 
 **AMD and Intel graphics are in beta.** ccFast runs on them, but it has been checked on few computers. Please tell us how it runs on yours in [AMD or Intel graphics (beta)](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=amd-intel-beta.yml).
@@ -121,7 +156,7 @@ All contact runs through GitHub. Tell us in two clicks whether ccFast runs on yo
 
 ## Updates
 
-Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast Free Edition 1.0.5*.
+Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast Free Edition 1.0.6*.
 
 ## Licence
 
