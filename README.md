@@ -64,6 +64,24 @@ Exposure, contrast, tones, white balance, skin, saturation and your LUT: the who
 
 Select the clips of a scene and click Auto Balance in one of them. Every other clip is matched to it: same exposure, same skin. Normalize and Reset work on the whole selection too.
 
+**A whole photo album:** on the Photo page, *Workspace › Scripts › Color › ccFast* has **Auto Balance Photo Album**, **Normalize Photo Album** and **Reset Photo Album**. Every photo of the open album is balanced on its own; photos with other grading stay as they are. Needs DaVinci Resolve 21.1.2 or later.
+
+## Where ccFast works
+
+| | The plug-in: bar in the viewer, A, Normalize, Reset | Many clips or photos at once: A with several clips, Scripts menu, AI |
+|---|---|---|
+| Color page | yes, as a node | yes, the selected clips or a whole timeline |
+| Edit page | yes, as a clip effect | no |
+| Fusion page and Fusion Studio | yes, as a node | no |
+| Photo page | yes, on a photo | yes, a whole photo album |
+
+**When balancing many at once helps – and when not**
+
+- **It helps** wherever people are in the picture, shot after shot: interviews, weddings, events, conferences, dailies – or the photo album of one shoot.
+- **One clip?** Just click A in the picture; no script needed.
+- **No faces?** Landscape, product shots and B-roll stay as they are and are listed for you. Light that looks intended – candle light, backlight, a face kept dark on purpose – keeps its colour too.
+- **Edit page and Fusion:** set ccFast there by hand. Balancing many clips at once works with ccFast nodes on the Color page only; it does not see ccFast on the Edit page or in Fusion, so a clip carrying it there would get a second one on the Color page. For a batch, put ccFast on the Color page.
+
 ## Remote control by AI
 
 ccFast is prepared to be run by an AI assistant. Instead of clicking through 300 clips, you say:
@@ -75,6 +93,7 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 - **You need** DaVinci Resolve **Studio** with *Preferences › System › General › External scripting using: Local*, and an assistant that may run programs on your computer. Tested with **Claude Code** on the Mac; on Windows not yet tested.
 - **Set up once:** in ccFast open *Help › Remote control by AI* and give the assistant the short text there (Copy button). It keeps the rules: use only ccFast, do no grading of its own, ask before changing the look.
 - **The guide for the assistant** is inside the plug-in: `Contents/Resources/auto_balance/AI-INTERFACE.md`.
+- **Photos:** say *"Balance my photo album with ccFast."* – the assistant does every photo of the open album the same way.
 - **Free version of Resolve:** use *Workspace › Scripts › ccFast* on the Color page instead – Auto Balance, Normalize and Reset for the selected clips.
 
 ## Requirements
@@ -84,6 +103,7 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 | DaVinci Resolve | 21 or later, free version or Studio |
 | Mac | Apple silicon (M1 or later), macOS 11 or later · also runs in Fusion Studio |
 | Windows | Windows 10 or 11, 64-bit · NVIDIA graphics · **AMD and Intel graphics: beta** |
+| Photo albums | DaVinci Resolve 21.1.2 or later |
 | Remote control by AI | DaVinci Resolve Studio · tested with Claude Code on the Mac |
 | Find it | type **cc** in the effects search |
 
@@ -96,11 +116,11 @@ All contact runs through GitHub. In ccFast, open *Help › Feedback*: your brows
 - [Works for me](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=works.yml)
 - [Report a problem](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=problem.yml)
 
-No time for a form? Just leave a short comment in [Works for you?](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/2) – for example *Windows 11 · RTX 4070 · Resolve Studio 21.1.2 · ccFast Free Edition 1.0.2 · works*. Please do not post personal data.
+No time for a form? Just leave a short comment in [Works for you?](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/2) – for example *Windows 11 · RTX 4070 · Resolve Studio 21.1.2 · ccFast Free Edition 1.0.3 · works*. Please do not post personal data.
 
 ## Updates
 
-Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast Free Edition 1.0.2*.
+Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast Free Edition 1.0.3*.
 
 ## Licence
 
