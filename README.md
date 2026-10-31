@@ -138,4 +138,4 @@ ccFast Free Edition is free. The installer shows the licence, and you accept it 
 - Extracting or rebuilding its image processing, its face measurement or its other methods, or using ccFast or anything learned from it to build a product or feature that does the same job.
 - Removing the name ccFast, copyright notices or licence texts.
 
-The full terms are in [LICENSE](LICENSE). ccFast uses components by other authors; their licences are in the plug-in, `Contents/Resources` (THIRD-PARTY-NOTICES.txt and the other licence files).
+As usual for free software, ccFast comes as it is, without warranty. The full terms are in [LICENSE](LICENSE). ccFast uses components by other authors; their licences are in the plug-in, `Contents/Resources` (THIRD-PARTY-NOTICES.txt and the other licence files).
