@@ -1,3 +1,5 @@
+name: AMD or Intel graphics (beta)
+description: Tell us how ccFast runs on your AMD or Intel graphics card on Windows.
 title: "AMD/Intel: "
 labels: ["amd-intel-beta"]
 body:
@@ -13,7 +15,7 @@ body:
     id: version
     attributes:
       label: ccFast version
-      placeholder: "Free Edition 1.0.4"
+      placeholder: "Free Edition 1.0.5"
     validations:
       required: true
   - type: input

@@ -107,7 +107,7 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 | Remote control by AI | DaVinci Resolve Studio · tested with Claude Code on the Mac |
 | Find it | type **cc** in the effects search |
 
-**AMD and Intel graphics are in beta.** ccFast runs on them, but it has been checked on few computers. Please tell us how it runs on yours in [AMD Intel Beta](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/categories/amd-intel-beta).
+**AMD and Intel graphics are in beta.** ccFast runs on them, but it has been checked on few computers. Please tell us how it runs on yours in [AMD or Intel graphics (beta)](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=amd-intel-beta.yml).
 
 ## Feedback
 
@@ -116,12 +116,12 @@ All contact runs through GitHub. Tell us in two clicks whether ccFast runs on yo
 - [Works](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=works.yml)
 - [Doesn't work](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=doesnt-work.yml)
 - [Report a problem in detail](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=problem.yml)
-
-No time for a form? Just leave a short comment in [Works for you?](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/2) – for example *Windows 11 · RTX 4070 · Resolve Studio 21.1.2 · ccFast Free Edition 1.0.4 · works*. Please do not post personal data.
+- [Question or idea](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=question.yml)
+- [AMD or Intel graphics (beta)](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=amd-intel-beta.yml)
 
 ## Updates
 
-Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast Free Edition 1.0.4*.
+Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast Free Edition 1.0.5*.
 
 ## Licence
 
