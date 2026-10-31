@@ -1,0 +1,33 @@
+name: Doesn't work
+description: Tell us that ccFast does not run on your computer.
+title: "Doesn't work: "
+labels: ["doesnt-work"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sorry about that! Everything below is filled in – just send it. A comment on what happens helps us a lot,
+        but it is not needed. Please no names, e-mail addresses or other personal data.
+  - type: input
+    id: version
+    attributes:
+      label: ccFast version
+      placeholder: "Free Edition 1.0.4"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: "macOS or Windows"
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card
+      placeholder: "e.g. NVIDIA GeForce RTX 4070, AMD Radeon RX 7800 XT, Apple M2"
+  - type: textarea
+    id: notes
+    attributes:
+      label: What happens? (optional)

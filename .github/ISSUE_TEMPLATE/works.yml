@@ -6,13 +6,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you! A short report shows which computers ccFast runs on.
-        Please write only about your computer and software – no names, e-mail addresses or other personal data.
+        Thank you! Everything below is filled in – just send it. A comment is welcome, but not needed.
+        Please no names, e-mail addresses or other personal data.
   - type: input
     id: version
     attributes:
       label: ccFast version
-      placeholder: "Free Edition 1.0.3"
+      placeholder: "Free Edition 1.0.4"
     validations:
       required: true
   - type: input
@@ -27,33 +27,7 @@ body:
     attributes:
       label: Graphics card
       placeholder: "e.g. NVIDIA GeForce RTX 4070, AMD Radeon RX 7800 XT, Apple M2"
-    validations:
-      required: true
-  - type: input
-    id: resolve
-    attributes:
-      label: DaVinci Resolve version
-      placeholder: "e.g. DaVinci Resolve Studio 21.1.2 or DaVinci Resolve 21.1.2 (free)"
-  - type: dropdown
-    id: result
-    attributes:
-      label: How does it run?
-      options:
-        - Everything I tried works
-        - It works, but something is odd (please describe below)
-    validations:
-      required: true
-  - type: checkboxes
-    id: tried
-    attributes:
-      label: What did you try?
-      options:
-        - label: Auto Balance (A)
-        - label: Normalize
-        - label: Dragging in the viewer (Exposure, Tones, White Balance, Saturation)
-        - label: Select Face, Select Skin or Select Neutrals
-        - label: Render or export
   - type: textarea
     id: notes
     attributes:
-      label: Anything else?
+      label: Comment (optional)

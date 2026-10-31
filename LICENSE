@@ -1,5 +1,5 @@
 ccFast Free Edition – Licence Agreement
-Version 1.1 · 30 October 2026
+Version 1.2 · 31 October 2026
 
 1. Scope
 This agreement applies to the ccFast Free Edition OpenFX plug-in, its installers, its help and the graphics check program
@@ -16,15 +16,19 @@ a) Sell, rent, lend or pass on the Software, or offer it for download anywhere e
    instead.
 b) Change, translate, decompile, disassemble or otherwise take apart the Software, except where the law expressly
    allows this and it cannot be ruled out by agreement (for example to make it work with other programs).
-c) Use the Software, parts of it or knowledge gained from it to build, train or improve another product or service
-   that does the same job.
-d) Remove or change the name ccFast, copyright notices or licence texts.
+c) Use the Software, parts of it or knowledge gained from it to build, train or improve another product, service or
+   feature that does the same job – also not inside another application, host or editing program.
+d) Copy or imitate the user interface of the Software in another product: its bar in the viewer, its icons, its
+   layout, its look and its way of working with the mouse in the picture.
+e) Extract, measure or reconstruct the image processing, the face measurement or other methods of the Software in
+   order to reproduce them.
+f) Remove or change the name ccFast, copyright notices or licence texts.
 
 4. Ownership
-The Software is licensed to you, not sold. All rights in the Software, its code, its image processing and the name
-ccFast stay with us. The Software contains components by other authors; they come with their own licences, listed in
-THIRD-PARTY-NOTICES.txt and the other licence files in the plug-in (Contents/Resources). For those components their
-licences apply.
+The Software is licensed to you, not sold. All rights in the Software, its code, its image processing, its user
+interface and design, its icons and the name ccFast stay with us. The Software contains components by other authors;
+they come with their own licences, listed in THIRD-PARTY-NOTICES.txt and the other licence files in the plug-in
+(Contents/Resources). For those components their licences apply.
 
 5. Later versions
 We may change these terms for later versions, and later versions or additional features may cost money. A version

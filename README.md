@@ -111,17 +111,18 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 
 ## Feedback
 
-All contact runs through GitHub. In ccFast, open *Help › Feedback*: your browser opens a short form with the ccFast version, your system and your graphics card filled in. You see everything before you send it; ccFast itself sends nothing and never connects to the internet. You can also use the forms directly:
+All contact runs through GitHub. Tell us in two clicks whether ccFast runs on your computer: press **Feedback** at the bottom of the ccFast controls (or *Help › Feedback*), choose **✓ Works** or **✗ Doesn't work**, then send the form. The ccFast version, your system and your graphics card are filled in; a comment is welcome, but not needed. You see everything before you send it; ccFast itself sends nothing and never connects to the internet. A free GitHub account is needed. The forms directly:
 
-- [Works for me](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=works.yml)
-- [Report a problem](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=problem.yml)
+- [Works](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=works.yml)
+- [Doesn't work](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=doesnt-work.yml)
+- [Report a problem in detail](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=problem.yml)
 
-No time for a form? Just leave a short comment in [Works for you?](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/2) – for example *Windows 11 · RTX 4070 · Resolve Studio 21.1.2 · ccFast Free Edition 1.0.3 · works*. Please do not post personal data.
+No time for a form? Just leave a short comment in [Works for you?](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/discussions/2) – for example *Windows 11 · RTX 4070 · Resolve Studio 21.1.2 · ccFast Free Edition 1.0.4 · works*. Please do not post personal data.
 
 ## Updates
 
-Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast Free Edition 1.0.3*.
+Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast Free Edition 1.0.4*.
 
 ## Licence
 
-ccFast Free Edition is free for private and commercial work. Please do not pass it on, change it or take it apart – the full terms are in [LICENSE](LICENSE). ccFast uses components by other authors; their licences are in the plug-in, `Contents/Resources` (THIRD-PARTY-NOTICES.txt and the other licence files).
+ccFast Free Edition is free for private and commercial work. Please do not pass it on, change it, take it apart or copy its interface – the full terms are in [LICENSE](LICENSE). ccFast uses components by other authors; their licences are in the plug-in, `Contents/Resources` (THIRD-PARTY-NOTICES.txt and the other licence files).
