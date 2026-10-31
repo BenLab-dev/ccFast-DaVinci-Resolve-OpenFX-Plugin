@@ -125,4 +125,17 @@ Click *Watch › Custom › Releases* at the top of this page to hear about new 
 
 ## Licence
 
-ccFast Free Edition is free for private and commercial work. Please do not pass it on, change it, take it apart or copy its interface – the full terms are in [LICENSE](LICENSE). ccFast uses components by other authors; their licences are in the plug-in, `Contents/Resources` (THIRD-PARTY-NOTICES.txt and the other licence files).
+ccFast Free Edition is free. The installer shows the licence, and you accept it before installing.
+
+**Allowed**
+- Use ccFast for private and for commercial work – paid jobs included, on any number of your own computers.
+- Everything you make with it – pictures, films, grades – belongs to you.
+
+**Not allowed**
+- Selling, renting, lending or passing on ccFast, or offering it for download anywhere else. Please link to this page instead.
+- Reverse engineering: decompiling, disassembling, changing or otherwise taking ccFast apart.
+- Copying or imitating its user interface – the bar in the viewer, the icons, the layout and the way of working with the mouse in the picture.
+- Extracting or rebuilding its image processing, its face measurement or its other methods, or using ccFast or anything learned from it to build a product or feature that does the same job.
+- Removing the name ccFast, copyright notices or licence texts.
+
+The full terms are in [LICENSE](LICENSE). ccFast uses components by other authors; their licences are in the plug-in, `Contents/Resources` (THIRD-PARTY-NOTICES.txt and the other licence files).
