@@ -24,6 +24,7 @@ Mac with Apple silicon and Windows · free for private and commercial work<br><b
 - Any footage: RAW, ProRes or H.265
 - Optional: Normalize finishes the clip
 - Ready for AI: an assistant balances a whole timeline for you
+- 100 % offline: no internet, no account, nothing is sent – works in closed networks too
 
 <img src="docs/viewer.png" alt="The ccFast bar in the DaVinci Resolve viewer">
 
@@ -154,6 +155,7 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 | Windows | Windows 10 or 11, 64-bit · NVIDIA graphics · **AMD and Intel graphics: beta** |
 | Photo albums | DaVinci Resolve 21.1.2 or later |
 | Remote control by AI | DaVinci Resolve Studio · tested with Claude Code on the Mac |
+| Internet | not needed – ccFast works 100 % offline, also in closed networks. It sends nothing; **Feedback** and **Check for Update** only open a web page when you click them |
 | Engine | on the graphics card for maximum speed: Metal on the Mac, CUDA (NVIDIA) and OpenCL (AMD, Intel) on Windows |
 | Find it | type **cc** in the effects search |
 
