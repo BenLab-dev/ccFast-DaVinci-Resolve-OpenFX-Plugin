@@ -2,9 +2,22 @@
 
 # ccFast – Face-driven color balance · OpenFX plugin for DaVinci Resolve
 
-**Newest version: ccFast Free Edition 1.0.8** · [Download](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest) · [How to update](#updates)
+<div align="center">
+<table>
+<tr>
+<td align="center">
+<sub><b>CURRENT RELEASE</b></sub>
+<h2>ccFast Free Edition 1.0.8</h2>
+Mac with Apple silicon and Windows · free for private and commercial work<br><br>
+<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0.8</b></a> &nbsp;·&nbsp; <a href="#updates">How to update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a>
+</td>
+</tr>
+</table>
+</div>
 
-**The correction you do in Resolve anyway. Just faster.** **ccFast Free Edition** – a free OpenFX plug-in for DaVinci Resolve on Mac and Windows. The go-to balancer for your daily work.
+<h2 align="center">The correction you do in Resolve anyway. Just faster.</h2>
+
+**ccFast Free Edition** – a free OpenFX plug-in for DaVinci Resolve on Mac and Windows. The go-to balancer for your daily work.
 
 - Exposure and white balance from the face – one click
 - Everything else: drag right in the picture
