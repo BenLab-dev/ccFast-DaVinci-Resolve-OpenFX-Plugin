@@ -9,7 +9,7 @@
 <sub><b>CURRENT RELEASE</b></sub>
 <h2>ccFast Free Edition 1.0.9</h2>
 Mac with Apple silicon and Windows · free for private and commercial work<br><br>
-<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0.9</b></a> &nbsp;·&nbsp; <a href="#updates">How to update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a>
+<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0.9</b></a> &nbsp;·&nbsp; <a href="#download-install-and-update">Install and update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a>
 </td>
 </tr>
 </table>
@@ -30,16 +30,6 @@ Mac with Apple silicon and Windows · free for private and commercial work<br><b
 
 > [!IMPORTANT]
 > **Switch on the Open FX overlay.** In Resolve's viewer, set the overlay menu (bottom left, the **fx** button) to **Open FX Overlay**. Only then does the ccFast bar appear in the picture, and you can work with the mouse right in the image.
-
-## Download and install
-
-Get the latest version under [Releases](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases).
-
-**macOS (Apple silicon):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_macOS.pkg`. macOS says it cannot check the package – click *Done*, open *System Settings › Privacy & Security* and click *Open Anyway*. Then follow the installer.
-
-**Windows (64-bit):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_Windows_Setup.exe`. If Windows shows *Windows protected your PC*, click *More info*, then *Run anyway*. To remove ccFast: *Settings › Apps › Installed apps › ccFast Free Edition › Uninstall*.
-
-Start DaVinci Resolve and type **cc** in the effects search. Drop ccFast on a clip or a node, then switch on the **Open FX Overlay** as shown above. Choose **Input** (your camera) and **Output** – until then the picture stays unchanged – and press **Save as Default** to keep them for every new node. The Help button in the plug-in explains every tool.
 
 ## Feels like part of Resolve – because it lives there
 
@@ -161,6 +151,18 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 
 **AMD and Intel graphics are in beta.** ccFast runs on them, but it has been checked on few computers. Please tell us how it runs on yours in [AMD or Intel graphics (beta)](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=amd-intel-beta.yml).
 
+## Download, install and update
+
+The newest version is always in the box at the top of this page – or under [Releases](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases).
+
+**macOS (Apple silicon):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_macOS.pkg`. macOS says it cannot check the package – click *Done*, open *System Settings › Privacy & Security* and click *Open Anyway*. Then follow the installer.
+
+**Windows (64-bit):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_Windows_Setup.exe`. If Windows shows *Windows protected your PC*, click *More info*, then *Run anyway*. To remove ccFast: *Settings › Apps › Installed apps › ccFast Free Edition › Uninstall*.
+
+Start DaVinci Resolve and type **cc** in the effects search. Drop ccFast on a clip or a node, then switch on the **Open FX Overlay** as shown above. Choose **Input** (your camera) and **Output** – until then the picture stays unchanged – and press **Save as Default** to keep them for every new node. The Help button in the plug-in explains every tool.
+
+**Update:** the **Check for Update** button at the bottom of the ccFast Inspector brings you here. The version you have is shown next to the name: *ccFast Free Edition 1.0.9*. To update, quit Resolve and install the new version over the old one – your gradings and what you kept with **Save as Default** stay. Click *Watch › Custom › Releases* at the top of this page to hear about new versions.
+
 ## Feedback
 
 All contact runs through GitHub. Tell us in two clicks whether ccFast runs on your computer: press **Feedback** at the bottom of the ccFast controls (or *Help › Feedback*), choose **✓ Works** or **✗ Doesn't work**, then send the form. The ccFast version, your system and your graphics card are filled in; a comment is welcome, but not needed. You see everything before you send it; ccFast itself sends nothing and never connects to the internet. A free GitHub account is needed. The forms directly:
@@ -170,10 +172,6 @@ All contact runs through GitHub. Tell us in two clicks whether ccFast runs on yo
 - [Report a problem in detail](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=problem.yml)
 - [Question or idea](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=question.yml)
 - [AMD or Intel graphics (beta)](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=amd-intel-beta.yml)
-
-## Updates
-
-The newest version is always at the top of this page. **Check for Update** at the bottom of the ccFast Inspector brings you here. The version you have is shown next to the name: *ccFast Free Edition 1.0.9*. To update, quit Resolve and install the new version over the old one – your gradings and what you kept with **Save as Default** stay. Click *Watch › Custom › Releases* at the top of this page to hear about new versions.
 
 ## Licence
 
