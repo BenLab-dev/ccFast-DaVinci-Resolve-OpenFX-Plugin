@@ -26,7 +26,7 @@ Mac with Apple silicon and Windows · free for private and commercial work<br><b
 - Ready for AI: an assistant balances a whole timeline for you
 - 100 % offline: no internet, no account, nothing is sent – works in closed networks too
 
-<img src="docs/viewer.jpg" alt="The ccFast bar and the face circle in the DaVinci Resolve viewer">
+<img src="docs/viewer.png" alt="The ccFast bar in the DaVinci Resolve viewer">
 <sub>Example picture made with AI.</sub>
 
 > [!IMPORTANT]
