@@ -2,6 +2,8 @@
 
 # ccFast – Face-driven color balance · OpenFX plugin for DaVinci Resolve
 
+**Newest version: ccFast Free Edition 1.0.8** · [Download](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest) · [How to update](#updates)
+
 **The correction you do in Resolve anyway. Just faster.** **ccFast Free Edition** – a free OpenFX plug-in for DaVinci Resolve on Mac and Windows. The go-to balancer for your daily work.
 
 - Exposure and white balance from the face – one click
@@ -23,7 +25,7 @@ Get the latest version under [Releases](https://github.com/BenLab-dev/ccFast-DaV
 
 **Windows (64-bit):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_Windows_Setup.exe`. If Windows shows *Windows protected your PC*, click *More info*, then *Run anyway*. To remove ccFast: *Settings › Apps › Installed apps › ccFast Free Edition › Uninstall*.
 
-Start DaVinci Resolve and type **cc** in the effects search. Drop ccFast on a clip or a node, then switch on the **Open FX Overlay** as shown above. The Help button in the plug-in explains every tool.
+Start DaVinci Resolve and type **cc** in the effects search. Drop ccFast on a clip or a node, then switch on the **Open FX Overlay** as shown above. Choose **Input** (your camera) and **Output** – until then the picture stays unchanged – and press **Save as Default** to keep them for every new node. The Help button in the plug-in explains every tool.
 
 ## Feels like part of Resolve – because it lives there
 
@@ -156,7 +158,7 @@ All contact runs through GitHub. Tell us in two clicks whether ccFast runs on yo
 
 ## Updates
 
-Click *Watch › Custom › Releases* at the top of this page to hear about new versions. The version you have is shown next to the name: *ccFast Free Edition 1.0.6*.
+The newest version is always at the top of this page. **Check for Update** at the bottom of the ccFast Inspector brings you here. The version you have is shown next to the name: *ccFast Free Edition 1.0.8*. To update, quit Resolve and install the new version over the old one – your gradings and what you kept with **Save as Default** stay. Click *Watch › Custom › Releases* at the top of this page to hear about new versions.
 
 ## Licence
 
