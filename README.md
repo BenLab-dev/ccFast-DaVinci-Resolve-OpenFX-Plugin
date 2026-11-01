@@ -27,7 +27,7 @@ Mac with Apple silicon and Windows · free for private and commercial work<br><b
 - 100 % offline: no internet, no account, nothing is sent – works in closed networks too
 
 <img src="docs/viewer.jpg" alt="The ccFast bar and the face circle in the DaVinci Resolve viewer">
-<sub>Screenshot from DaVinci Resolve: the ccFast bar and Select Face around the face · example picture made with AI</sub>
+<sub>Example picture made with AI.</sub>
 
 > [!IMPORTANT]
 > **Switch on the Open FX overlay.** In Resolve's viewer, set the overlay menu (bottom left, the **fx** button) to **Open FX Overlay**. Only then does the ccFast bar appear in the picture, and you can work with the mouse right in the image.
@@ -79,7 +79,7 @@ ccFast stands for color correction that starts from the face.
 <img src="docs/before_after_frau2.jpg" alt="Before and after Auto Balance: woman in a workshop">
 <img src="docs/before_after_markt.jpg" alt="Before and after Auto Balance: woman at a market stall">
 
-<sub>Example pictures made with AI. The “before” got a wrong exposure and white balance on purpose, the way a camera would record it. The “after” is one click on Auto Balance in DaVinci Resolve – nothing else changed.</sub>
+<sub>Example pictures made with AI.</sub>
 
 ### Under the hood: shot, not graded
 
