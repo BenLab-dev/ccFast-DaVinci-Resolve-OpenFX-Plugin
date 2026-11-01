@@ -7,9 +7,9 @@
 <tr>
 <td align="center">
 <sub><b>CURRENT RELEASE</b></sub>
-<h2>ccFast Free Edition 1.0.8</h2>
+<h2>ccFast Free Edition 1.0.9</h2>
 Mac with Apple silicon and Windows · free for private and commercial work<br><br>
-<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0.8</b></a> &nbsp;·&nbsp; <a href="#updates">How to update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a>
+<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0.9</b></a> &nbsp;·&nbsp; <a href="#updates">How to update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a>
 </td>
 </tr>
 </table>
@@ -173,7 +173,7 @@ All contact runs through GitHub. Tell us in two clicks whether ccFast runs on yo
 
 ## Updates
 
-The newest version is always at the top of this page. **Check for Update** at the bottom of the ccFast Inspector brings you here. The version you have is shown next to the name: *ccFast Free Edition 1.0.8*. To update, quit Resolve and install the new version over the old one – your gradings and what you kept with **Save as Default** stay. Click *Watch › Custom › Releases* at the top of this page to hear about new versions.
+The newest version is always at the top of this page. **Check for Update** at the bottom of the ccFast Inspector brings you here. The version you have is shown next to the name: *ccFast Free Edition 1.0.9*. To update, quit Resolve and install the new version over the old one – your gradings and what you kept with **Save as Default** stay. Click *Watch › Custom › Releases* at the top of this page to hear about new versions.
 
 ## Licence
 
