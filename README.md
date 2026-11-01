@@ -26,7 +26,8 @@ Mac with Apple silicon and Windows · free for private and commercial work<br><b
 - Ready for AI: an assistant balances a whole timeline for you
 - 100 % offline: no internet, no account, nothing is sent – works in closed networks too
 
-<img src="docs/viewer.png" alt="The ccFast bar in the DaVinci Resolve viewer">
+<img src="docs/viewer.jpg" alt="The ccFast bar and the face circle in the DaVinci Resolve viewer">
+<sub>Screenshot from DaVinci Resolve: the ccFast bar and Select Face around the face · example picture made with AI</sub>
 
 > [!IMPORTANT]
 > **Switch on the Open FX overlay.** In Resolve's viewer, set the overlay menu (bottom left, the **fx** button) to **Open FX Overlay**. Only then does the ccFast bar appear in the picture, and you can work with the mouse right in the image.
@@ -68,6 +69,17 @@ ccFast stands for color correction that starts from the face.
 - **A face is in almost every shot** – and it is what the audience looks at first.
 - **White and grey are not.** Plenty of frames have nothing neutral to pick.
 - **And grey is not always grey.** A grey wall in the shade or a white shirt under a warm lamp will fool a neutral picker.
+
+### Before and after – one click on Auto Balance
+
+<img src="docs/before_after_hero.jpg" alt="Before and after Auto Balance: woman at a table lamp">
+<img src="docs/before_after_mann.jpg" alt="Before and after Auto Balance: man by a window">
+<img src="docs/before_after_nord_mann.jpg" alt="Before and after Auto Balance: man in a wooden cabin">
+<img src="docs/before_after_nord_frau2.jpg" alt="Before and after Auto Balance: woman in a wooden café">
+<img src="docs/before_after_frau2.jpg" alt="Before and after Auto Balance: woman in a workshop">
+<img src="docs/before_after_markt.jpg" alt="Before and after Auto Balance: woman at a market stall">
+
+<sub>Example pictures made with AI. The “before” got a wrong exposure and white balance on purpose, the way a camera would record it. The “after” is one click on Auto Balance in DaVinci Resolve – nothing else changed.</sub>
 
 ### Under the hood: shot, not graded
 
