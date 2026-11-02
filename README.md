@@ -23,6 +23,7 @@ Mac with Apple silicon and Windows · free for private and commercial work<br><b
 - Everything else: drag right in the picture
 - Any footage: RAW, ProRes or H.265
 - Optional: Normalize finishes the clip
+- Contrast, saturation and skin: one drag each – the skin stays natural
 - Ready for AI: an assistant balances a whole timeline for you
 - 100 % offline: no internet, no account, nothing is sent – works in closed networks too
 
@@ -95,6 +96,15 @@ ccFast stands for color correction that starts from the face.
 - **Contrast and tones** – in linear light, pivoting on 18 % mid grey and measured in stops.
 - **Saturation and skin** – in a perceptual colour model: colourfulness changes, hue and lightness stay.
 - Displayed with ACES 2.0, itself built on a model of human colour perception.
+
+## Contrast, colour and skin – natural by design
+
+- **Contrast** – drag left or right. It works around mid grey, the way light behaves on set: colours stay natural instead of washing out or turning garish.
+- **Saturation with Protect Skin** – more or less colour for the whole scene, while the skin stays as it is.
+- **Skin Tone** – shows only the skin in colour and everything else in grey. Drag up or down for richer or paler skin, right for redder, left for more yellow – the rest of the picture does not change. Switch it off before you deliver.
+
+<img src="docs/skin_tone.jpg" alt="Skin Tone: only the skin stays in colour, everything else turns grey">
+<sub>Example picture made with AI.</sub>
 
 ## Balance first
 
