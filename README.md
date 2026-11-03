@@ -195,6 +195,8 @@ All contact runs through GitHub. Tell us in two clicks whether ccFast runs on yo
 - [Question or idea](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=question.yml)
 - [AMD or Intel graphics (beta)](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=amd-intel-beta.yml)
 
+We read every message, but there is no guaranteed support or response time.
+
 ## Licence
 
 ccFast Free Edition is free. The installer shows the licence, and you accept it before installing.
