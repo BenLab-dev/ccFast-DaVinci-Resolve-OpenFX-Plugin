@@ -61,7 +61,7 @@ Colorists use panels to keep their eyes on the image. ccFast does it with a mous
 | **Contrast** – drag left or right | **Select Skin** – white balance from the skin | **Skin Tone** – change only the skin | **Normalize** – optional finish: black and white in place, also after your LUT |
 | **Tones** – shadows, mid tones, highlights | **Kelvin and Tint** – drag up and down, left and right | **Saturation** – drag up or down | **Reset All** – all controls back to the start |
 
-Auto Balance, Normalize and Reset All also work on several selected clips at once.
+Auto Balance, Normalize and Reset All also work on several selected clips at once (DaVinci Resolve Studio).
 
 ## Built around the face
 
@@ -124,13 +124,13 @@ Exposure, contrast, tones, white balance, skin, saturation and your LUT: the who
 
 ## Whole scenes at once
 
-Select the clips of a scene and click Auto Balance in one of them. Every other clip is matched to it: same exposure, same skin. Normalize and Reset work on the whole selection too.
+In DaVinci Resolve Studio: select the clips of a scene and click Auto Balance in one of them. Every other clip is matched to it: same exposure, same skin. Normalize and Reset work on the whole selection too.
 
-**A whole photo album:** on the Photo page, *Workspace › Scripts › Color › ccFast* has **Auto Balance Photo Album**, **Normalize Photo Album** and **Reset Photo Album**. Every photo of the open album is balanced on its own; photos with other grading stay as they are. Needs DaVinci Resolve 21.1.2 or later.
+**A whole photo album** (DaVinci Resolve Studio): on the Photo page, *Workspace › Scripts › Color › ccFast* has **Auto Balance Photo Album**, **Normalize Photo Album** and **Reset Photo Album**. Every photo of the open album is balanced on its own; photos with other grading stay as they are. Needs DaVinci Resolve 21.1.2 or later.
 
 ## Where ccFast works
 
-| | The plug-in: bar in the viewer, A, Normalize, Reset | Many clips or photos at once: A with several clips, Scripts menu, AI |
+| | The plug-in: bar in the viewer, A, Normalize, Reset | Many clips or photos at once: A with several clips, Scripts menu, AI (Resolve Studio) |
 |---|---|---|
 | Color page | yes, as a node | yes, the selected clips or a whole timeline |
 | Edit page | yes, as a clip effect | no |
@@ -156,7 +156,7 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 - **Set up once:** in ccFast open *Help › Remote control by AI* and give the assistant the short text there (Copy button). It keeps the rules: use only ccFast, do no grading of its own, ask before changing the look.
 - **The guide for the assistant** is inside the plug-in: `Contents/Resources/auto_balance/AI-INTERFACE.md`.
 - **Photos:** say *"Balance my photo album with ccFast."* – the assistant does every photo of the open album the same way.
-- **Free version of Resolve:** use *Workspace › Scripts › ccFast* on the Color page instead – Auto Balance, Normalize and Reset for the selected clips.
+- **Free version of Resolve:** several clips at once, photo albums, the Scripts menu and remote control by AI need DaVinci Resolve Studio – in our test the free Resolve 21.1.2 did not offer the ccFast scripts. Everything inside the plug-in itself works in the free version.
 
 ## Requirements
 
@@ -165,7 +165,8 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 | DaVinci Resolve | 21 or later, free version or Studio |
 | Mac | Apple silicon (M1 or later), macOS 11 or later · also runs in Fusion Studio |
 | Windows | Windows 10 or 11, 64-bit · NVIDIA graphics · **AMD and Intel graphics: beta** |
-| Photo albums | DaVinci Resolve 21.1.2 or later |
+| Photo albums | DaVinci Resolve Studio 21.1.2 or later |
+| Several clips at once, Scripts menu | DaVinci Resolve Studio |
 | Remote control by AI | DaVinci Resolve Studio · tested with Claude Code on the Mac |
 | Internet | not needed – ccFast works 100 % offline, also in closed networks. It sends nothing; **Feedback** and **Check for Update** only open a web page when you click them |
 | Engine | on the graphics card for maximum speed: Metal on the Mac, CUDA (NVIDIA) and OpenCL (AMD, Intel) on Windows |
