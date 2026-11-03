@@ -7,9 +7,9 @@
 <tr>
 <td align="center">
 <sub><b>CURRENT RELEASE</b></sub>
-<h2>ccFast Free Edition 1.0.9</h2>
+<h2>ccFast Free Edition 1.0.10</h2>
 Mac with Apple silicon and Windows · free for private and commercial work<br><br>
-<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0.9</b></a> &nbsp;·&nbsp; <a href="#download-install-and-update">Install and update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a>
+<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0.10</b></a> &nbsp;·&nbsp; <a href="#download-install-and-update">Install and update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a>
 </td>
 </tr>
 </table>
@@ -184,7 +184,7 @@ The newest version is always in the box at the top of this page – or under [Re
 
 Start DaVinci Resolve and type **cc** in the effects search. Drop ccFast on a clip or a node, then switch on the **Open FX Overlay** as shown above. Choose **Input** (your camera) and **Output** – until then the picture stays unchanged – and press **Save as Default** to keep them for every new node. The Help button in the plug-in explains every tool.
 
-**Update:** the **Check for Update** button at the bottom of the ccFast Inspector brings you here. The version you have is shown next to the name: *ccFast Free Edition 1.0.9*. To update, quit Resolve and install the new version over the old one – your gradings and what you kept with **Save as Default** stay. Click *Watch › Custom › Releases* at the top of this page to hear about new versions.
+**Update:** the **Check for Update** button at the bottom of the ccFast Inspector brings you here. The version you have is shown next to the name: *ccFast Free Edition 1.0.10*. To update, quit Resolve and install the new version over the old one – your gradings and what you kept with **Save as Default** stay. Click *Watch › Custom › Releases* at the top of this page to hear about new versions.
 
 ## Feedback
 
