@@ -179,7 +179,7 @@ The newest version is always in the box at the top of this page – or under [Re
 
 **macOS (Apple silicon):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_macOS.pkg`. macOS says it cannot check the package – click *Done*, open *System Settings › Privacy & Security* and click *Open Anyway*. Then follow the installer.
 
-**Windows (64-bit):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_Windows_Setup.exe`. If Windows shows *Windows protected your PC*, click *More info*, then *Run anyway*. To remove ccFast: *Settings › Apps › Installed apps › ccFast Free Edition › Uninstall*.
+**Windows (64-bit):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_Windows_Setup.exe`. If Windows shows *Windows protected your PC*, click *More info*, then *Run anyway*. Prefer no installer? Download `ccFast_Free_Edition_<version>_Windows.zip` instead and copy the two folders as its README.txt describes – then Windows shows no warning. To remove ccFast: *Settings › Apps › Installed apps › ccFast Free Edition › Uninstall*.
 
 Start DaVinci Resolve and type **cc** in the effects search. Drop ccFast on a clip or a node, then switch on the **Open FX Overlay** as shown above. Choose **Input** (your camera) and **Output** – until then the picture stays unchanged – and press **Save as Default** to keep them for every new node. The Help button in the plug-in explains every tool.
 
