@@ -135,11 +135,9 @@ This helps wherever people are in the picture, shot after shot: interviews, wedd
 
 | | DaVinci Resolve (free) | DaVinci Resolve Studio |
 |---|:---:|:---:|
-| ccFast on the Color, Edit, Fusion and Photo page | ✓ | ✓ |
-| Every tool in the viewer – Auto Balance, Normalize, Reset and all the rest | ✓ | ✓ |
+| The whole plug-in with every tool – on the Color, Edit, Fusion and Photo page | ✓ | ✓ |
 | Several clips or a whole timeline at once | – | ✓ |
 | A whole photo album at once | – | ✓ |
-| Scripts menu *Workspace › Scripts › ccFast* | – | ✓ |
 | Remote control by AI | – | ✓ |
 
 ccFast also runs in Fusion Studio. To balance several clips at once, put ccFast on the Color page. Photo albums need Resolve 21.1.2 or later.
@@ -164,7 +162,7 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 | DaVinci Resolve | 21 or later, free version or Studio |
 | Mac | Apple silicon (M1 or later), macOS 11 or later · also runs in Fusion Studio |
 | Windows | Windows 10 or 11, 64-bit · NVIDIA graphics · **AMD and Intel graphics: beta** |
-| Several clips, photo albums, Scripts menu, AI | DaVinci Resolve Studio – see [Where ccFast works](#where-ccfast-works) |
+| Several clips, photo albums, AI | DaVinci Resolve Studio – see [Where ccFast works](#where-ccfast-works) |
 | Internet | not needed – ccFast works 100 % offline, also in closed networks. It sends nothing; **Feedback** and **Check for Update** only open a web page when you click them |
 | Engine | on the graphics card for maximum speed: Metal on the Mac, CUDA (NVIDIA) and OpenCL (AMD, Intel) on Windows |
 | Find it | type **cc** in the effects search |
