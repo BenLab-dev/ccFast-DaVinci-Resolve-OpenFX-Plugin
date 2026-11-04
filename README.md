@@ -177,7 +177,7 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 
 ## Why free?
 
-Everything costs more these days, and colorists feel it too. AI is changing our work faster than ever. We wanted to give something back: a tool that saves you time every day and costs you nothing. The Free Edition stays free – for private and commercial work.
+Everything costs more these days, and editors, colorists and content creators all feel it – while AI is changing how we work. So this tool is free. If it saves you a little time, that's all we wanted. The Free Edition stays free – for private and commercial work.
 
 ## Download, install and update
 
