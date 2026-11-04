@@ -127,23 +127,22 @@ Exposure, contrast, tones, white balance, skin, saturation and your LUT: the who
 
 In DaVinci Resolve Studio: select the clips of a scene and click Auto Balance in one of them. Every other clip is matched to it: same exposure, same skin. Normalize and Reset work on the whole selection too.
 
+This helps wherever people are in the picture, shot after shot: interviews, weddings, events, conferences, dailies. Clips without faces – landscape, product shots, B-roll – stay as they are and are listed for you; so does light that looks intended, like candle light or backlight.
+
 **A whole photo album** (DaVinci Resolve Studio): on the Photo page, *Workspace › Scripts › Color › ccFast* has **Auto Balance Photo Album**, **Normalize Photo Album** and **Reset Photo Album**. Every photo of the open album is balanced on its own; photos with other grading stay as they are. Needs DaVinci Resolve 21.1.2 or later.
 
 ## Where ccFast works
 
-| | The plug-in: bar in the viewer, A, Normalize, Reset | Many clips or photos at once: A with several clips, Scripts menu, AI (Resolve Studio) |
-|---|---|---|
-| Color page | yes, as a node | yes, the selected clips or a whole timeline |
-| Edit page | yes, as a clip effect | no |
-| Fusion page and Fusion Studio | yes, as a node | no |
-| Photo page | yes, on a photo | yes, a whole photo album |
+| | DaVinci Resolve (free) | DaVinci Resolve Studio |
+|---|:---:|:---:|
+| ccFast on the Color, Edit, Fusion and Photo page | ✓ | ✓ |
+| Every tool in the viewer – Auto Balance, Normalize, Reset and all the rest | ✓ | ✓ |
+| Several clips or a whole timeline at once | – | ✓ |
+| A whole photo album at once | – | ✓ |
+| Scripts menu *Workspace › Scripts › ccFast* | – | ✓ |
+| Remote control by AI | – | ✓ |
 
-**When balancing many at once helps – and when not**
-
-- **It helps** wherever people are in the picture, shot after shot: interviews, weddings, events, conferences, dailies – or the photo album of one shoot.
-- **One clip?** Just click A in the picture; no script needed.
-- **No faces?** Landscape, product shots and B-roll stay as they are and are listed for you. Light that looks intended – candle light, backlight, a face kept dark on purpose – keeps its colour too.
-- **Edit page and Fusion:** set ccFast there by hand. Balancing many clips at once works with ccFast nodes on the Color page only; it does not see ccFast on the Edit page or in Fusion, so a clip carrying it there would get a second one on the Color page. For a batch, put ccFast on the Color page.
+ccFast also runs in Fusion Studio. To balance several clips at once, put ccFast on the Color page. Photo albums need Resolve 21.1.2 or later.
 
 ## Remote control by AI
 
@@ -157,7 +156,6 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 - **Set up once:** in ccFast open *Help › Remote control by AI* and give the assistant the short text there (Copy button). It keeps the rules: use only ccFast, do no grading of its own, ask before changing the look.
 - **The guide for the assistant** is inside the plug-in: `Contents/Resources/auto_balance/AI-INTERFACE.md`.
 - **Photos:** say *"Balance my photo album with ccFast."* – the assistant does every photo of the open album the same way.
-- **Free version of Resolve:** several clips at once, photo albums, the Scripts menu and remote control by AI need DaVinci Resolve Studio – in our test the free Resolve 21.1.2 did not offer the ccFast scripts. Everything inside the plug-in itself works in the free version.
 
 ## Requirements
 
@@ -166,9 +164,7 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 | DaVinci Resolve | 21 or later, free version or Studio |
 | Mac | Apple silicon (M1 or later), macOS 11 or later · also runs in Fusion Studio |
 | Windows | Windows 10 or 11, 64-bit · NVIDIA graphics · **AMD and Intel graphics: beta** |
-| Photo albums | DaVinci Resolve Studio 21.1.2 or later |
-| Several clips at once, Scripts menu | DaVinci Resolve Studio |
-| Remote control by AI | DaVinci Resolve Studio · tested with Claude Code on the Mac |
+| Several clips, photo albums, Scripts menu, AI | DaVinci Resolve Studio – see [Where ccFast works](#where-ccfast-works) |
 | Internet | not needed – ccFast works 100 % offline, also in closed networks. It sends nothing; **Feedback** and **Check for Update** only open a web page when you click them |
 | Engine | on the graphics card for maximum speed: Metal on the Mac, CUDA (NVIDIA) and OpenCL (AMD, Intel) on Windows |
 | Find it | type **cc** in the effects search |
