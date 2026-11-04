@@ -9,7 +9,8 @@
 <sub><b>CURRENT RELEASE</b></sub>
 <h2>ccFast Free Edition 1.0.10</h2>
 Mac with Apple silicon and Windows · free for private and commercial work<br><br>
-<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0.10</b></a> &nbsp;·&nbsp; <a href="#download-install-and-update">Install and update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a>
+<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0.10</b></a> &nbsp;·&nbsp; <a href="#download-install-and-update">Install and update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a><br><br>
+<sub>ccFast is published only on this page. Copies from other sites may have been altered.</sub>
 </td>
 </tr>
 </table>
@@ -177,6 +178,8 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 ## Download, install and update
 
 The newest version is always in the box at the top of this page – or under [Releases](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases).
+
+**Download ccFast only from this page.** We publish it nowhere else – copies from other sites may have been altered. Every release lists a checksum for each file in `SHA256SUMS.txt`. To compare, type `shasum -a 256 <file>` in the Mac Terminal or `certutil -hashfile <file> SHA256` in the Windows Command Prompt – the long number must match.
 
 **macOS (Apple silicon):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_macOS.pkg`. macOS says it cannot check the package – click *Done*, open *System Settings › Privacy & Security* and click *Open Anyway*. Then follow the installer.
 
