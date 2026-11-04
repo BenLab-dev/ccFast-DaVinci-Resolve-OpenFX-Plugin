@@ -175,6 +175,10 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 
 **AMD and Intel graphics are in beta.** ccFast runs on them, but it has been checked on few computers. Please tell us how it runs on yours in [AMD or Intel graphics (beta)](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=amd-intel-beta.yml).
 
+## Why free?
+
+Everything costs more these days, and colorists feel it too. AI is changing our work faster than ever. We wanted to give something back: a tool that saves you time every day and costs you nothing. The Free Edition stays free – for private and commercial work.
+
 ## Download, install and update
 
 The newest version is always in the box at the top of this page – or under [Releases](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases).
