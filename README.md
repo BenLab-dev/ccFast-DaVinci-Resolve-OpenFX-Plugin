@@ -151,7 +151,7 @@ ccFast is prepared to be run by an AI assistant. Instead of clicking through 300
 
 The assistant runs ccFast's own script on every clip of the timeline – Auto Balance, and Normalize if you want it – and a window tells you when it is done. Clips that already have ccFast keep their grade, other nodes and keyframes; only exposure and white balance are set. Nothing is rendered and nothing leaves your computer. Afterwards the assistant tells you which clips you should look at – the final touch is yours.
 
-- **You need** DaVinci Resolve **Studio** with *Preferences › System › General › External scripting using: Local*, and an assistant that may run programs on your computer. Tested with **Claude Code** on the Mac; on Windows not yet tested.
+- **You need** DaVinci Resolve **Studio** with *Preferences › System › General › External scripting using: Local*, and an assistant that may run programs on your computer. Tested with **Claude Code** and **Codex** on the Mac; on Windows not yet tested.
 - **Set up once:** in ccFast open *Help › Remote control by AI* and give the assistant the short text there (Copy button). It keeps the rules: use only ccFast, do no grading of its own, ask before changing the look.
 - **The guide for the assistant** is inside the plug-in: `Contents/Resources/auto_balance/AI-INTERFACE.md`.
 - **Photos:** say *"Balance my photo album with ccFast."* – the assistant does every photo of the open album the same way.
