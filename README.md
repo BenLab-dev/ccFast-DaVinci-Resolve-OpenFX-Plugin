@@ -74,7 +74,7 @@ ccFast stands for color correction that starts from the face.
 - **White and grey are not.** Plenty of frames have nothing neutral to pick.
 - **And grey is not always grey.** A grey wall in the shade or a white shirt under a warm lamp will fool a neutral picker.
 
-**Grey still works – when you choose it.** Is there a grey card or a white wall in the same light as your subject? Draw an ellipse around it with **Select Neutrals**: it turns neutral, and the white balance comes from there. Face or grey – you decide, shot by shot.
+**The automatic reads the face** – because faces are what most shots have in common. **Grey works too, when you point at it:** is there a grey card or a white wall in the same light as your subject? Draw an ellipse around it with **Select Neutrals** – it turns neutral, and the white balance comes from there. Face automatically, grey by choice – shot by shot.
 
 ### Before and after – one click on Auto Balance
 
