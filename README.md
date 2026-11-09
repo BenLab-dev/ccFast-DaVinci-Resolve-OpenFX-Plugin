@@ -22,6 +22,7 @@ Mac with Apple silicon and Windows · free for private and commercial work<br><b
 **ccFast Free Edition** – a free OpenFX plug-in for DaVinci Resolve on Mac and Windows. The go-to balancer for your daily work.
 
 - Exposure and white balance from the face – one click
+- Something grey or white in the shot? Circle it – white balance from the grey
 - Everything else: drag right in the picture
 - Any footage: RAW, ProRes or H.265
 - Optional: Normalize finishes the clip
@@ -72,6 +73,8 @@ ccFast stands for color correction that starts from the face.
 - **A face is in almost every shot** – and it is what the audience looks at first.
 - **White and grey are not.** Plenty of frames have nothing neutral to pick.
 - **And grey is not always grey.** A grey wall in the shade or a white shirt under a warm lamp will fool a neutral picker.
+
+**Grey still works – when you choose it.** Is there a grey card, a white wall or a white shirt in the same light as your subject? Draw an ellipse around it with **Select Neutrals**: it turns neutral, and the white balance comes from there. Face or grey – you decide, shot by shot.
 
 ### Before and after – one click on Auto Balance
 
