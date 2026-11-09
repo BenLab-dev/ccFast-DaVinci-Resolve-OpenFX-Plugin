@@ -76,6 +76,9 @@ ccFast stands for color correction that starts from the face.
 
 **The automatic reads the face** – because faces are what most shots have in common. **Grey works too, when you point at it:** is there a grey card or a white wall in the same light as your subject? Draw an ellipse around it with **Select Neutrals** – it turns neutral, and the white balance comes from there. Face automatically, grey by choice – shot by shot.
 
+<img src="docs/select_neutrals.jpg" alt="Before and after Select Neutrals: an ellipse on a grey card sets the white balance">
+<sub>Example picture made with AI.</sub>
+
 ### Before and after – one click on Auto Balance
 
 <img src="docs/before_after_hero.jpg" alt="Before and after Auto Balance: woman at a table lamp">
