@@ -7,10 +7,9 @@
 <tr>
 <td align="center">
 <sub><b>CURRENT RELEASE</b></sub>
-<h2>ccFast Free Edition 1.0.14</h2>
+<h2>ccFast 1.0</h2>
 Mac with Apple silicon and Windows · free for private and commercial work<br><br>
-<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0.14</b></a> &nbsp;·&nbsp; <a href="#download-install-and-update">Install and update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a><br><br>
-<a href="#why-free">♥&nbsp;Want to give something? Give it to people who need it more.</a><br><br>
+<a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0</b></a> &nbsp;·&nbsp; <a href="#download-install-and-update">Install and update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a><br><br>
 <sub>ccFast is published only on this page. Copies from other sites may have been altered.</sub>
 </td>
 </tr>
@@ -19,7 +18,7 @@ Mac with Apple silicon and Windows · free for private and commercial work<br><b
 
 <h2 align="center">The correction you do in Resolve anyway. Just faster.</h2>
 
-**ccFast Free Edition** – a free OpenFX plug-in for DaVinci Resolve on Mac and Windows. The go-to balancer for your daily work.
+**ccFast** – a free OpenFX plug-in for DaVinci Resolve on Mac and Windows. The go-to balancer for your daily work.
 
 - Exposure and white balance from the face – one click
 - Something grey or white in the shot? Circle it – white balance from the grey
@@ -176,36 +175,19 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 
 **AMD and Intel graphics are in beta.** ccFast runs on them, but it has been checked on few computers. Please tell us how it runs on yours in [AMD or Intel graphics (beta)](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=amd-intel-beta.yml).
 
-## Why free?
-
-Everything costs more these days, and editors, colorists and content creators all feel it – while AI is changing how we work. So this tool is free. If it saves you a little time, that's all we wanted. The Free Edition stays free – for private and commercial work.
-
-<div align="center">
-<table>
-<tr>
-<td align="center">
-<sub><b>WANT TO GIVE SOMETHING?</b></sub>
-<h3>♥ Please give it to people who need it more.</h3>
-<a href="https://plan-international.org/get-involved/make-a-donation/"><b>Plan International</b></a> &nbsp;·&nbsp; <a href="https://donate.unicef.org/donate/now"><b>UNICEF</b></a> &nbsp;·&nbsp; <a href="https://www.directrelief.org/donate"><b>Direct Relief</b></a> &nbsp;·&nbsp; <a href="https://www.savethechildren.net/"><b>Save the Children</b></a> &nbsp;·&nbsp; <a href="https://childfindofamerica.org/donate/"><b>Child Find of America</b></a><br><br>
-<sub>Entirely voluntary. Your donation goes straight to them – we receive nothing.</sub>
-</td>
-</tr>
-</table>
-</div>
-
 ## Download, install and update
 
 The newest version is always in the box at the top of this page – or under [Releases](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases).
 
 **Download ccFast only from this page.** We publish it nowhere else – copies from other sites may have been altered. Every release lists a checksum for each file in `SHA256SUMS.txt`. To compare, type `shasum -a 256 <file>` in the Mac Terminal or `certutil -hashfile <file> SHA256` in the Windows Command Prompt – the long number must match.
 
-**macOS (Apple silicon):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_macOS.pkg`. macOS says it cannot check the package – click *Done*, open *System Settings › Privacy & Security* and click *Open Anyway*. Then follow the installer.
+**macOS (Apple silicon):** quit DaVinci Resolve and double-click `ccFast_<version>_macOS.pkg`. macOS says it cannot check the package – click *Done*, open *System Settings › Privacy & Security* and click *Open Anyway*. Then follow the installer.
 
-**Windows (64-bit):** quit DaVinci Resolve and double-click `ccFast_Free_Edition_<version>_Windows_Setup.exe`. If Windows shows *Windows protected your PC*, click *More info*, then *Run anyway*. Prefer no installer? Download `ccFast_Free_Edition_<version>_Windows.zip` instead and copy the two folders as its README.txt describes – then Windows shows no warning. To remove ccFast: *Settings › Apps › Installed apps › ccFast Free Edition › Uninstall*.
+**Windows (64-bit):** quit DaVinci Resolve and double-click `ccFast_<version>_Windows_Setup.exe`. If Windows shows *Windows protected your PC*, click *More info*, then *Run anyway*. Prefer no installer? Download `ccFast_<version>_Windows.zip` instead and copy the two folders as its README.txt describes – then Windows shows no warning. To remove ccFast: *Settings › Apps › Installed apps › ccFast › Uninstall*.
 
 Start DaVinci Resolve and type **cc** in the effects search. Drop ccFast on a clip or a node, then switch on the **Open FX Overlay** as shown above. Choose **Input** (your camera) and **Output** – until then the picture stays unchanged – and press **Save as Default** to keep them for every new node. The Help button in the plug-in explains every tool.
 
-**Update:** the **Check for Update** button at the bottom of the ccFast Inspector brings you here. The version you have is shown next to the name: *ccFast Free Edition 1.0.14*. To update, quit Resolve and install the new version over the old one – your gradings and what you kept with **Save as Default** stay. Click *Watch › Custom › Releases* at the top of this page to hear about new versions.
+**Update:** the **Check for Update** button at the bottom of the ccFast Inspector brings you here. The version you have is shown next to the name: *ccFast 1.0*. To update, quit Resolve and install the new version over the old one – your gradings and what you kept with **Save as Default** stay. Click *Watch › Custom › Releases* at the top of this page to hear about new versions.
 
 ## Feedback
 
@@ -221,7 +203,7 @@ We read every message, but there is no guaranteed support or response time.
 
 ## Licence
 
-ccFast Free Edition is free. The installer shows the licence, and you accept it before installing.
+ccFast is free. The installer shows the licence, and you accept it before installing.
 
 **Allowed**
 - Use ccFast for private and for commercial work – paid jobs included, on any number of your own computers.

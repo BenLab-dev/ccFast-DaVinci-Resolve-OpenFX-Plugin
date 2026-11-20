@@ -17,7 +17,7 @@ body:
     id: version
     attributes:
       label: ccFast version (optional)
-      placeholder: "Free Edition 1.0.5"
+      placeholder: "1.0"
   - type: input
     id: system
     attributes:
