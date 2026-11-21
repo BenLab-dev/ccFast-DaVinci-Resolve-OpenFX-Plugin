@@ -26,7 +26,7 @@ Everything costs more these days, and editors, colorists and content creators al
 <td align="center">
 <sub><b>WANT TO GIVE SOMETHING?</b></sub>
 <h3>♥ Please give it to people who need it more.</h3>
-<a href="https://plan-international.org/get-involved/make-a-donation/"><b>Plan International</b></a> &nbsp;·&nbsp; <a href="https://donate.unicef.org/donate/now"><b>UNICEF</b></a> &nbsp;·&nbsp; <a href="https://www.directrelief.org/donate"><b>Direct Relief</b></a> &nbsp;·&nbsp; <a href="https://www.savethechildren.net/"><b>Save the Children</b></a> &nbsp;·&nbsp; <a href="https://childfindofamerica.org/donate/"><b>Child Find of America</b></a><br><br>
+<a href="https://plan-international.org/get-involved/make-a-donation/"><b>Plan International</b></a> &nbsp;·&nbsp; <a href="https://donate.unicef.org/donate/now"><b>UNICEF</b></a> &nbsp;·&nbsp; <a href="https://www.directrelief.org/donate"><b>Direct Relief</b></a> &nbsp;·&nbsp; <a href="https://www.savethechildren.net/"><b>Save the Children</b></a> &nbsp;·&nbsp; <a href="https://childfindofamerica.org/donate/"><b>Child Find of America</b></a> &nbsp;·&nbsp; <a href="https://www.caritas-international.de/hilfeweltweit/naherosten/palaestina/israel-palaestina-konflikt"><b>Caritas international</b></a> &nbsp;·&nbsp; <a href="https://www.malteser-international.org/de/hilfe-weltweit/naher-osten/spenden-gaza-nothilfe.html"><b>Malteser International</b></a> &nbsp;·&nbsp; <a href="https://www.aerztederwelt.org/spenden/spenden-fuer-gaza/"><b>Ärzte der Welt</b></a><br><br>
 <sub>Entirely voluntary. Your donation goes straight to them – we receive nothing.</sub>
 </td>
 </tr>
