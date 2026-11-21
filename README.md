@@ -10,6 +10,7 @@
 <h2>ccFast 1.0</h2>
 Mac with Apple silicon and Windows · free for private and commercial work<br><br>
 <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases/latest"><b>⬇&nbsp;Download&nbsp;1.0</b></a> &nbsp;·&nbsp; <a href="#download-install-and-update">Install and update</a> &nbsp;·&nbsp; <a href="https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/releases">All releases</a><br><br>
+<a href="#why-free">♥&nbsp;Want to give something? Give it to people who need it more.</a><br><br>
 <sub>ccFast is published only on this page. Copies from other sites may have been altered.</sub>
 </td>
 </tr>
@@ -174,6 +175,23 @@ The assistant runs ccFast's own script on every clip of the timeline – Auto Ba
 | Find it | type **cc** in the effects search |
 
 **AMD and Intel graphics are in beta.** ccFast runs on them, but it has been checked on few computers. Please tell us how it runs on yours in [AMD or Intel graphics (beta)](https://github.com/BenLab-dev/ccFast-DaVinci-Resolve-OpenFX-Plugin/issues/new?template=amd-intel-beta.yml).
+
+## Why free?
+
+Everything costs more these days, and editors, colorists and content creators all feel it – while AI is changing how we work. So this tool is free. If it saves you a little time, that's all we wanted. The Free Edition stays free – for private and commercial work.
+
+<div align="center">
+<table>
+<tr>
+<td align="center">
+<sub><b>WANT TO GIVE SOMETHING?</b></sub>
+<h3>♥ Please give it to people who need it more.</h3>
+<a href="https://plan-international.org/get-involved/make-a-donation/"><b>Plan International</b></a> &nbsp;·&nbsp; <a href="https://donate.unicef.org/donate/now"><b>UNICEF</b></a> &nbsp;·&nbsp; <a href="https://www.directrelief.org/donate"><b>Direct Relief</b></a> &nbsp;·&nbsp; <a href="https://www.savethechildren.net/"><b>Save the Children</b></a> &nbsp;·&nbsp; <a href="https://childfindofamerica.org/donate/"><b>Child Find of America</b></a><br><br>
+<sub>Entirely voluntary. Your donation goes straight to them – we receive nothing.</sub>
+</td>
+</tr>
+</table>
+</div>
 
 ## Download, install and update
 
